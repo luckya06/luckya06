@@ -5,10 +5,10 @@
 </div>
 
 <br/>
-<p align="center">
+<p align="left">
   <a href="https://github.com/luckya06/2026">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=luckya06&repo=2026&theme=merko&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=4ADE80&text_color=86efac" />
-  </a>
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=luckya06&repo=2026&theme=merko&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=4ADE80&text_color=86efac" />
+</a>
 </p>
 <div align="center">
 <img src="https://i.pinimg.com/736x/fa/69/ee/fa69ee3d7b4e7857e16d10b7955be6ea.jpg?font=Fira+Code&weight=500&size=16&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=520&lines=ingeniería+informática+de+software+🌿;Plantilla+%E2%80%94+plantilla;plantilla+%2F+plantilla+%2F+plantilla;plantilla" alt="Typing SVG" />
