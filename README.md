@@ -10,10 +10,10 @@
   <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=luckya06&repo=2026&theme=merko&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=4ADE80&text_color=86efac" />
 </a>
 </p>
-
+<br/>
 <p align="right">
   <a href="https://github.com/luckya06/claude-and-lucia">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=luckya06&repo=2026&theme=merko&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=4ADE80&text_color=86efac" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=luckya06&repo=claude-and-lucia&theme=merko&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=4ADE80&text_color=86efac" />
 </a>
 </p>
 <div align="center">
